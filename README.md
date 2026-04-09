@@ -7,6 +7,7 @@
 
 - <b>Windows Server</b>
   - [Users, Groups, OUs](https://github.com/bworlton15/Users_Groups_OUs)
+  - [GPO Wallpaper](https://github.com/bworlton15/GPO-Wallpaper)
 
 <h2>📱 Python Projects:</h2>
 
